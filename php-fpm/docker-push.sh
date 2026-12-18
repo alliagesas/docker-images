@@ -2,7 +2,8 @@
 
 VERSION="8.5"
 
-docker build -t php-fpm -f "Dockerfile-${VERSION}" .
+#docker build --pull -t php-fpm -f "Dockerfile-${VERSION}" .
+docker build --pull -t php-fpm -f Dockerfile-${VERSION} .
 # Changement de version de PHP ?"
 docker image tag php-fpm alliage/php-fpm:${VERSION}
 # Définition du tag "latest"
